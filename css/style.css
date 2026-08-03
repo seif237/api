@@ -1,0 +1,76 @@
+:root{
+   
+
+
+    --color-white:rgb(0, 0, 0);
+    --color-black:rgb(255, 254, 254);
+    --main-color: rgb(237, 248, 14);
+    --scond-color: rgb(114, 111, 111);
+}
+.naav h3{
+    color: red;
+        text-shadow: 1px 2px 4px black;
+}
+ 
+
+/* start stale home  */
+.mode .light{
+    display: var(--color-white);
+}
+.home{
+    background-color: var(--scond-color);
+    
+}
+.home img{
+    
+    width: 80%;
+    border-radius: 50%;
+}
+.home p{
+    font-family:initial;
+    word-spacing: 10px;
+    letter-spacing: 2.5px;
+    font-size: larger;
+ }
+ .home h1{
+        word-spacing: 10px;
+
+ }
+ /* start stele cheefs */
+ .cheef{
+    background-color: var(--color-white);
+ }
+ .cheef img{
+    width: 100%;
+ }
+ .card img:hover{
+    scale: 1.3;
+    transition: all 3s;
+ }
+ .cheef h1{
+            color: var(--color-black);
+
+ }
+ /* food  */
+ .food img{
+    width: 100%;
+    
+ }
+
+.food{
+    background-color: var(--color-white);
+}
+
+.food h1{
+    color: var(--color-black);
+}
+ .plan{
+        background-color: var(--color-white);
+
+ }
+ .footercap{
+  background-color: var(--scond-color);  
+ }
+ footer{
+    background-color: var(--color-white);
+ }

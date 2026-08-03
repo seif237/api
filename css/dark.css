@@ -1,0 +1,19 @@
+:root:has(.mode input:checked){
+    /* --color-white:rgb(0, 0, 0);
+    --color-black:rgb(255, 254, 254);
+    --main-color: rgb(237, 248, 14);
+    --scond-color: rgb(114, 111, 111); */
+     --color-white:white;
+    --color-black:black;
+    --main-color: rgb(251, 13, 13);
+    --scond-color: rgb(225, 223, 223);
+}
+
+
+body:has(.mode input:checked).mode .dark{
+ display: none;
+}
+
+/* body:has(.mode input:checked).mode .light{
+ display: block;
+} */
